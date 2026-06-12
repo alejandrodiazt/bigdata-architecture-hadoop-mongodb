@@ -1,0 +1,5 @@
+{"id":1,"fecha":"2024-01-15","producto":"Laptop","categoria":"Electronica","monto":1200,"region":"Norte","vendedor_id":"V001"}
+{"id":2,"fecha":"2024-01-16","producto":"Mouse","categoria":"Electronica","monto":25.50,"region":"Sur","vendedor_id":"V002"}
+{"id":3,"fecha":"2024-01-17","producto":"Teclado","categoria":"Electronica","monto":45,"region":"Centro","vendedor_id":"V001"}
+{"id":4,"fecha":"2024-01-18","producto":"Monitor","categoria":"Electronica","monto":350,"region":"Norte","vendedor_id":"V003"}
+{"id":5,"fecha":"2024-01-19","producto":"Webcam","categoria":"Electronica","monto":89.99,"region":"Sur","vendedor_id":"V002"}
